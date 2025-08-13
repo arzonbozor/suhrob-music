@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Namuna 1",
+    "artist": "Demo Ijrochi",
+    "url": "songs/demo1.mp3",
+    "cover": "assets/logo.svg",
+    "duration": 0
+  },
+  {
+    "title": "Namuna 2",
+    "artist": "Demo Ijrochi",
+    "url": "songs/demo2.mp3",
+    "cover": "assets/logo.svg",
+    "duration": 0
+  }
+]

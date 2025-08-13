@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SUHROB MUSIC — Admin qo‘llanma</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>.container{max-width:900px;margin:0 auto;padding:2rem}</style>
+</head>
+<body>
+  <div class="container">
+    <h1>Admin: Qo‘shiq qo‘shish va saytni yangilash</h1>
+    <p>Bu sayt statik (backend yo‘q), shuning uchun <strong>GitHub Pages</strong> orqali ishlaydi. Yangi trek qo‘shish uchun quyidagi tartibda ish tuting:</p>
+    <ol>
+      <li><strong>songs</strong> nomli papka yarating (repository ichida). MP3 fayllarni shu papkaga yuklang.</li>
+      <li><strong>songs.json</strong> faylini ochib, har bir yangi trek uchun quyidagi formatda obyekt qo‘shing:</li>
+    </ol>
+<pre><code>[
+  {
+    "title": "Qo'shiq nomi",
+    "artist": "Ijrochi",
+    "url": "songs/qoshiq.mp3",
+    "cover": "assets/cover-example.jpg",  // ixtiyoriy
+    "duration": 0                         // ixtiyoriy; 0 qoldirsangiz avtomatik aniqlanadi
+  }
+]</code></pre>
+    <ol start="3">
+      <li>O‘zgartirishlarni <em>Commit</em> va <em>Push</em> qiling. GitHub Pages avtomatik yangilanadi.</li>
+    </ol>
+    <h2>GitHub Pages’ga joylash (bepul)</h2>
+    <ol>
+      <li>GitHub’da yangi <strong>public repository</strong> oching, masalan: <em>suhrob-music</em>.</li>
+      <li>Ushbu loyihadagi barcha fayllarni (index.html, app.js, styles.css, songs.json, assets/...) yuklang.</li>
+      <li>Repository → Settings → Pages bo‘limiga kiring.</li>
+      <li><em>Build and deployment</em> qismida: <strong>Source: Deploy from a branch</strong>, <strong>Branch: main</strong>, papka: <strong>/ (root)</strong>.</li>
+      <li>Saqlang. 1 daqiqadan so‘ng sahifa manzili chiqadi, odatda: <code>https://USERNAME.github.io/suhrob-music/</code>.</li>
+    </ol>
+    <p><a href="index.html">← Saytga qaytish</a></p>
+  </div>
+</body>
+</html>

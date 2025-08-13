@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>SUHROB MUSIC — Onlayn audio tinglash va yuklab olish</title>
+  <meta name="description" content="SUHROB MUSIC — qo‘shiqlarni tinglang, playlist yarating va mp3 yuklab oling.">
+  <link rel="preload" href="assets/logo.svg" as="image" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="SUHROB MUSIC logotip" class="logo" />
+      <h1>SUHROB MUSIC</h1>
+    </div>
+    <div class="search-wrap">
+      <input id="search" type="search" placeholder="Qidirish: qo‘shiq, ijrochi..." autocomplete="off" />
+      <select id="sort">
+        <option value="newest">Yangi qo‘shilgan</option>
+        <option value="title">Nomi (A–Z)</option>
+        <option value="artist">Ijrochi (A–Z)</option>
+        <option value="duration">Davomiyligi (uzundan qisqa)</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="main">
+    <aside class="playlist">
+      <h2>Playlist</h2>
+      <ul id="queue"></ul>
+      <div class="playlist-actions">
+        <button id="clearQueue" class="btn ghost">Tozalash</button>
+        <button id="shuffleQueue" class="btn">Shuffle</button>
+      </div>
+    </aside>
+
+    <section class="library">
+      <div class="toolbar">
+        <h2>Kutubxona</h2>
+        <span id="countBadge" class="badge">0 ta trek</span>
+      </div>
+      <ul id="tracks" class="tracks"></ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="player" id="player">
+      <button id="prevBtn" class="icon" title="Oldingi">⏮</button>
+      <button id="playPauseBtn" class="icon" title="Tinglash/Pauza">▶️</button>
+      <button id="nextBtn" class="icon" title="Keyingi">⏭</button>
+      <div class="now">
+        <div id="nowTitle" class="now-title">Hech narsa tanlanmagan</div>
+        <div id="nowArtist" class="now-artist"></div>
+      </div>
+      <div class="time">
+        <span id="currentTime">0:00</span>
+        <input id="seek" type="range" min="0" max="100" value="0" step="0.1" />
+        <span id="totalTime">0:00</span>
+      </div>
+      <div class="right-controls">
+        <label class="vol">
+          🔊
+          <input id="volume" type="range" min="0" max="1" value="0.9" step="0.01" />
+        </label>
+        <button id="downloadBtn" class="btn">Yuklab olish</button>
+      </div>
+      <audio id="audio" preload="metadata"></audio>
+    </div>
+    <div class="footnote">
+      <a href="admin.html">Admin</a> · © <span id="year"></span> SUHROB MUSIC
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
